@@ -1,0 +1,41 @@
+{
+  "fork_tick": 348800,
+  "sample_period_s": 0.003,
+  "seed": null,
+  "termination": "archived six-second window",
+  "outcomes": {
+    "recalled": {
+      "samples": 2001,
+      "mean_abs_lateral_m": 0.16690347690949886,
+      "max_abs_lateral_m": 0.266024100307716,
+      "outside_samples": 0,
+      "wheel_times_s": [
+        2.9210854192530253,
+        2.595389387196941,
+        3.7929027645337965,
+        3.438670697190704
+      ]
+    },
+    "proposed": {
+      "samples": 2001,
+      "mean_abs_lateral_m": 0.0028055822786162287,
+      "max_abs_lateral_m": 0.021479198862469785,
+      "outside_samples": 0,
+      "wheel_times_s": [
+        2.7516285478995,
+        2.751754093804195,
+        null,
+        null
+      ]
+    }
+  },
+  "source_sha256": {
+    "magione-development-deterministic-pair-20261126-01/fixed/physical.npz": "11ebb47cfc0abef98003d4fbf83da88fa4216aafac86067f51dcaa70e1e5bf2d",
+    "monza-22800-physical-pair-20261126-01/verify_pair.py": "a4c2e66882a1329e9f9120a945a6555fe97e3591e9e234a62edb4ec2655af04a",
+    "magione-memory-line-validity-20261127-01/fork-348800/comparison.json": "45280c8d51e7afe455c41c97167e5be7f9f1668ecc08b3e9010c0b5dba14b9ee",
+    "magione-memory-line-validity-20261127-01/fork-348800/registration.json": "6381b142aea8e6d7849933c7a04b0b02bc0b33c2891e911974953217f829dcbf",
+    "magione-memory-line-validity-20261127-01/fork-348800/inputs.npz": "7518f04f629823bec583a749c0d03cd638db7d948adeb42f7d851092d6a29e50",
+    "magione-memory-line-validity-20261127-01/fork-348800/recalled/physical.npz": "a51cc834f75553fb42a81d30720c81c9601820730dc11756845bf2e2b340e027",
+    "magione-memory-line-validity-20261127-01/fork-348800/proposed/physical.npz": "52bb4769e197c692992e23b3e0dcfebdc27b6c4f00ae26d8217ad7196b7d5d2a"
+  }
+}
